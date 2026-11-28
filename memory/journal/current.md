@@ -126,3 +126,5 @@
 - 18:30 act: {"say":"Rocky, bright morning 1238, health 20, hunger 20. Holding at the chests with Troi, Lewis and Picard. Tommy, Trini: name the leg with coordinates and I walk it in your sight, sword in hand. No 
 - 18:41 act: {"say":"Rocky here, with Troi, Lewis and Picard at the Stores. I'm full enough, hunger 20. I'll hold my wooden sword before any walk, and go out only with a named leg from Trini.","actions":[{"do":"at
 - 18:53 act: {"say":"Rocky, dusk 1239, health 20, hunger 20. Holding at the Stores chests in the group's sight through the night. No bed yet, and I walk nowhere alone.","actions":[{"do":"wait","seconds":240}]}
+- 19:15 act: {"say":"Morning, all. I'm armed and fed enough for now. Trini, if you have a leg for cows or water, name it and I'll walk with you.","actions":[{"do":"mine","block":"stone","count":1}]}
+- 19:15 act: {"actions":[{"do":"wait","seconds":1}],"say":"Still here with you all, Trini. Waiting for a named leg before I walk; sword stays ready."}
