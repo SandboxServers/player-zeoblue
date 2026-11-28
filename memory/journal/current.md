@@ -124,3 +124,5 @@
 - 18:16 act: {"say":"Rocky here, hunger full. Picard, I only have rotten flesh and I keep it for when I am hungry. Worf, your potato should go to whoever is hungriest."}
 - 18:26 act: {"say":"Morning, all. I'm here with you. I'll hold my wooden sword before we walk anywhere. Hungry? Name yourself, and stand close.","intent":{"goal":"hold_with_group_until_day","program":"rest","argu
 - 18:30 act: {"say":"Rocky, bright morning 1238, health 20, hunger 20. Holding at the chests with Troi, Lewis and Picard. Tommy, Trini: name the leg with coordinates and I walk it in your sight, sword in hand. No 
+- 18:41 act: {"say":"Rocky here, with Troi, Lewis and Picard at the Stores. I'm full enough, hunger 20. I'll hold my wooden sword before any walk, and go out only with a named leg from Trini.","actions":[{"do":"at
+- 18:53 act: {"say":"Rocky, dusk 1239, health 20, hunger 20. Holding at the Stores chests in the group's sight through the night. No bed yet, and I walk nowhere alone.","actions":[{"do":"wait","seconds":240}]}
