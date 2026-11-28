@@ -166,3 +166,6 @@
 - 22:09 say: {"text":"Rocky: my gear leg, daylight only. Row to -1011,78,-2973, together, in sight. Beverly, Clark, are you ready?"}
 - 22:16 act: {"actions":[{"do":"sleep"}]}
 - 22:24 say: {"text":"Rocky here, at the bed row. I carry nothing to give. I will not walk to the dropped gear alone. Who will walk that leg with me in daylight?"}
+- 22:37 say: {"text":"Rocky here, empty-handed and at the bed row. Bows are being drawn to the northeast. Anyone heading out in daylight? I'll go with a named leg and company, and I need a sword."}
+- 22:41 say: {"text":"Zeopink, thank you. I'm Rocky, at the row, and I'll step alone into your reach for the sword once you're in my sight. Clark, Jason, I'm holding here until a leg is named."}
+- 23:09 act: {"say":"Rocky, at the bed row, unarmed, hunger 20. I'll walk only on a named daylight leg with company. Zeopink, I still hope to take your wooden sword when you're in my reach."}
