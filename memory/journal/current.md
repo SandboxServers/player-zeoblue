@@ -169,3 +169,6 @@
 - 22:37 say: {"text":"Rocky here, empty-handed and at the bed row. Bows are being drawn to the northeast. Anyone heading out in daylight? I'll go with a named leg and company, and I need a sword."}
 - 22:41 say: {"text":"Zeopink, thank you. I'm Rocky, at the row, and I'll step alone into your reach for the sword once you're in my sight. Clark, Jason, I'm holding here until a leg is named."}
 - 23:09 act: {"say":"Rocky, at the bed row, unarmed, hunger 20. I'll walk only on a named daylight leg with company. Zeopink, I still hope to take your wooden sword when you're in my reach."}
+- 23:22 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3060}}],"say":"Rocky here, unarmed, taking a bed in the row for the night. Zeogreen, I'll take your wooden sword at dawn if it's still open."}
+- 23:22 act: {"actions":[{"do":"note","text":"Night 1252. Bed click failed (that block is a bed); trying sleep at the row with Zeogreen in reach."}]}
+- 23:30 act: {"actions":[],"say":"Rocky at the row, dawn 1253, health 20, hunger 20, empty pack. Zeopink, I'll step alone into your reach for the wooden sword when you're in my sight. Clark and Jason, I have no fo
