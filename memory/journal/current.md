@@ -122,3 +122,5 @@
 - 17:44 act: {"say":"Rocky at the stores hall at dusk, health 20, hunger 20, sword in pack. I stay with the group tonight, nobody alone. I hold 4 rotten flesh and 2 spider eye for whoever names himself hungriest a
 - 17:48 act: {"say":"Rocky at the stores hall, morning 1236, health 20, hunger 20. I hold with the group. Trini, name the leg and I will walk it in your sight with the sword in hand."}
 - 18:16 act: {"say":"Rocky here, hunger full. Picard, I only have rotten flesh and I keep it for when I am hungry. Worf, your potato should go to whoever is hungriest."}
+- 18:26 act: {"say":"Morning, all. I'm here with you. I'll hold my wooden sword before we walk anywhere. Hungry? Name yourself, and stand close.","intent":{"goal":"hold_with_group_until_day","program":"rest","argu
+- 18:30 act: {"say":"Rocky, bright morning 1238, health 20, hunger 20. Holding at the chests with Troi, Lewis and Picard. Tommy, Trini: name the leg with coordinates and I walk it in your sight, sword in hand. No 
