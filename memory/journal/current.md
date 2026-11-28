@@ -131,3 +131,38 @@
 - 19:30 act: {"actions":[{"do":"use","item":"wooden_sword"}],"say":"It's night and I'm staying right here with you all. Wooden sword in hand. Anyone know a free white bed?"}
 - 19:34 act: {"actions":[{"do":"wait","seconds":120}],"say":"Rocky here at the Stores, morning. Health 20, hunger 20, wooden sword in hand. I walk only with a named leg from Trini; I'll hold with the group until t
 - 19:36 act: {"actions":[{"do":"wait","seconds":240}]}
+- 19:56 act: {"actions":[{"do":"note","text":"Holding with the group at the Stores chests. My 1 dirt is owed to Lara, so I am not giving it to Troi yet."}],"say":"Troi, I have just one dirt, and it is promised to 
+- 20:00 act: {"actions":[{"do":"note","text":"Midday 1242. Troi's cow walk is not a leg Trini named, so I stay at the chests with the group. Hunger full, holding 4 rotten flesh for the hungriest."}],"say":"Rocky h
+- 20:04 act: {"actions":[{"do":"wait","seconds":240}],"say":"Rocky, dusk 1242, health 20, hunger 20, sword in hand. Holding at the Stores chests in the group's sight through the night. No bed yet, and I walk nowhe
+- 20:08 act: {"actions":[{"do":"note","text":"Morning 1243. Night passed at the Stores chests with the group, health 20, hunger 20. No leg from Trini yet; still no bed. Holding."}]}
+- 20:12 act: {"actions":[{"do":"use","item":"wooden_sword"}],"intent":{"goal":"join_troi_cow_leg","program":"follow","arguments":{"target":"ag_troi_01"},"wake_on":["directly_addressed","unexpected_damage","precond
+- 20:13 act: {"actions":[{"do":"note","text":"Walked to the cow spot area at -1006,79,-2973 with Troi's named leg. Follow lost them (out of sight). Holding still here, sword in hand, until they are in view."}],"sa
+- 20:17 act: {"actions":[],"say":"Rocky at -1006,79,-2973, sword in hand, not enclosed. Troi, I can't see you from here. Name where you are and I'll come in your sight before dusk. I'll only enter a cell you name.
+- 20:20 act: {"actions":[{"do":"goto","target":"ag_troi_01"}],"say":"Rocky here, sword in hand. Coming to stand near you, Troi, inside your sight. I won't enter the cell until you say it's sealed."}
+- 20:23 act: {"actions":[{"do":"goto","target":{"x":-1009,"y":78,"z":-2973}}],"say":"Rocky, morning 1243, health 20, hunger 20, sword in hand. Walking the 3 blocks to Troi's named spot at -1009,78,-2973 in dayligh
+- 20:23 act: {"actions":[],"say":"Troi, I'm beside you at -1010,78,-2973, sword in hand, in your reach. I'll wait outside the cell until you name it sealed."}
+- 20:27 act: {"actions":[],"say":"Rocky, midday 1244, health 20, hunger 20. I'm holding outside your cell, Troi, in your sight. I won't enter until you name it sealed."}
+- 20:31 act: {"actions":[],"say":"Rocky, dusk 1244, health 20, hunger 20, sword in hand. I'm staying beside Troi in reach, outside his unsealed cell, all night. Troi, name it when it's sealed."}
+- 20:48 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Spider at my north-west. Fighting it with my sword."}
+- 20:48 act: {"actions":[{"do":"eat"}],"say":"Morning. The spider is dead. I'm at -997, 81, -2999, not sure where Troi is. Eating now."}
+- 20:48 act: {"actions":[{"do":"unstick"}],"say":"Eating rotten flesh has to wait until my hunger drops to 6. I'm holding still in daylight, sword in hand, looking for Troi."}
+- 20:52 say: {"text":"Rocky here, at -995, 81, -2999, in daylight. I can't see you, Picard. Name your position and I'll walk to you in daylight."}
+- 20:56 act: {"actions":[{"do":"goto","target":{"x":-1006,"y":79,"z":-2973}}],"say":"Walking to you now in daylight, Picard, sword in hand."}
+- 21:01 say: {"text":"Rocky here, beside Picard, sword in hand. Staying close, not entering an open cell. Troi, name it when it's sealed."}
+- 21:09 say: {"text":"Morning, Picard. Rocky here, still beside you, health steady. Troi's cell is not sealed as far as I know, so we stay out and keep watch together."}
+- 21:21 say: {"text":"Rocky here, beside Picard, still in the open at the cow spot. Troi, I have one cobblestone if you need it to close the last side. Tell me the gap and I'll hand it over from reach."}
+- 21:23 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to my east, fighting it with my sword."}
+- 21:23 say: {"text":"Rocky: I was knocked away to -1023, 68, -2948. Alone, health 12.6, creeper to the north. Picard, Troi, where are you? I'm holding my sword."}
+- 21:24 act: {"actions":[{"do":"goto","target":{"x":-1010,"y":79,"z":-2972}}],"say":"Rocky: health is 1.6. I'm heading to the crafting table area, away from the creeper.","intent":{"goal":"reach_camp_at_night","pr
+- 21:24 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"cobblestone","count":1}],"say":"Troi, here is the cobblestone. I'm right beside you. My health is 1.6, so I'll stay close."}
+- 21:24 say: {"text":"Troi, the cobblestone is in your hands. I'll stay beside you until morning and not walk off alone."}
+- 21:32 say: {"text":"Troi, I have one dirt left. Tell me the exact gap and I'll hand it to you, or place it if you name the cell. I'm staying beside you."}
+- 21:42 say: {"text":"Rocky here. I died at the crafting table and I'm back at the spawn with nothing. Zeogreen, Zeopink, I'm nearby. I'll stay here until morning."}
+- 21:50 say: {"text":"Morning. I have nothing but my health and hunger, both full. Billy, Beverly, I'll hold with you. I'm not walking alone to my dropped gear; I'll wait for a daylight leg with someone who knows 
+- 21:59 say: {"text":"Rocky at the bed row, dusk 1248, health 20, hunger 20, empty pack. Holding here with the row. I have no food to give, so I will not walk at night."}
+- 21:59 act: {"actions":[{"do":"use","at":{"x":-946,"y":73,"z":-3060}}]}
+- 22:03 act: {"actions":[{"do":"sleep"}]}
+- 22:03 say: {"text":"Rocky, woke at the bed row after the night. Health 20, hunger 20, empty pack. I want my dropped gear back at -1011,78,-2973, but only on a named daylight leg with company. Who will walk it wi
+- 22:09 say: {"text":"Rocky: my gear leg, daylight only. Row to -1011,78,-2973, together, in sight. Beverly, Clark, are you ready?"}
+- 22:16 act: {"actions":[{"do":"sleep"}]}
+- 22:24 say: {"text":"Rocky here, at the bed row. I carry nothing to give. I will not walk to the dropped gear alone. Who will walk that leg with me in daylight?"}
