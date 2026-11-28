@@ -128,3 +128,6 @@
 - 18:53 act: {"say":"Rocky, dusk 1239, health 20, hunger 20. Holding at the Stores chests in the group's sight through the night. No bed yet, and I walk nowhere alone.","actions":[{"do":"wait","seconds":240}]}
 - 19:15 act: {"say":"Morning, all. I'm armed and fed enough for now. Trini, if you have a leg for cows or water, name it and I'll walk with you.","actions":[{"do":"mine","block":"stone","count":1}]}
 - 19:15 act: {"actions":[{"do":"wait","seconds":1}],"say":"Still here with you all, Trini. Waiting for a named leg before I walk; sword stays ready."}
+- 19:30 act: {"actions":[{"do":"use","item":"wooden_sword"}],"say":"It's night and I'm staying right here with you all. Wooden sword in hand. Anyone know a free white bed?"}
+- 19:34 act: {"actions":[{"do":"wait","seconds":120}],"say":"Rocky here at the Stores, morning. Health 20, hunger 20, wooden sword in hand. I walk only with a named leg from Trini; I'll hold with the group until t
+- 19:36 act: {"actions":[{"do":"wait","seconds":240}]}
