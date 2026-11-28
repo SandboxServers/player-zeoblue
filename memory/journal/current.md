@@ -1,4 +1,7 @@
 # Journal
+- 1237 dawn: held at the stores hall through night 1236 with the group in reach; an enderman was seen at the bed row and Tommy and Clark came back here. Nobody slept outside a bed. Health 20, hunger 20. No planks, no sealed cell confirmed; I place nothing.
+- 1236 midday: still at the stores hall with the group. Trini's north-west leg (to -940,71,-3080) and south leg (to -919,71,-3010) found no water or cows; the south leg was blocked. I stayed put, nobody alone. Health 20, hunger 20. Holding 4 rotten flesh and 2 spider eye for whoever is alone and hungry.
+- 1235 dusk: at the stores hall -920,71,-3040 with the group in sight (Trini, Clark, Tommy, Zack, Troi, Worf, Adam, Lewis, Picard). Health 20, hunger 20. Travel intent failed "way blocked" but I was already there. Holding; staying together for the night, nobody alone.
 - 21:07 act: {"say":"Rocky, morning 1174. Hunger 17, sword in hand. I'm joining the cow hunt with Sacagawea, Earhart and MacGyver, in sight of the group. I hold 2 bread for whoever names themselves hungry.","inten
 - 21:08 act: {"say":"Rocky at Odo's cow pen with MacGyver. A spider is 13 west; I'm watching it. Hunger 17. Looking for the cow."}
 - 21:15 act: {"say":"Rocky coming to the jungle logs to help Curie against the spider near Troi. Sword in hand.","actions":[{"do":"goto","target":{"x":-993,"y":78,"z":-2976}}]}
@@ -107,3 +110,14 @@
 - 16:46 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3060},"item":"wooden_sword"}],"say":"Rocky here, awake with a sword in hand. Trini, I'll bed down near you and keep watch. Troi, come stand by the ro
 - 16:48 act: {"actions":[],"say":"Billy, I'm Rocky, with you at the row. I'll go with you and Trini in daylight, sword in hand. Water and cows first."}
 - 16:57 say: {"text":"Rocky here at the row, in sight of Trini. Health 20, hunger 20. Waiting for a named leg; I'll go with the group only."}
+- 17:19 act: {"say":"Rocky here, with you Trini. Which way are the cows or water? I go only with a named leg, and I want to hold my wooden sword first."}
+- 17:21 act: {"say":"Night now, no leg, nobody alone. I'll try the free white bed at -945 next to Trini, in the group.","actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3060}}]}
+- 17:25 act: {"say":"Morning all. Rocky here, with Trini in reach. Health 20, hunger 20, wooden sword in pack. No food to give now. Trini, when you name a leg with coordinates, I come in company."}
+- 17:29 act: {"say":"Rocky here, morning 1235, health 20, hunger 20, wooden sword in hand. I hold by the row with Trini and Billy. Trini, name the leg when you have coordinates and I go with you.","actions":[{"do"
+- 17:33 act: {"say":"Rocky, dusk 1235, health 20, hunger 20, sword in hand. Going to a free bed in the row among Tommy, Zack and Billy. No leg tonight.","actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3060}
+- 17:33 act: {"actions":[{"do":"use","at":{"x":-947,"y":73,"z":-3060}}]}
+- 17:33 act: {"say":"Rocky, night 1235, health 20, hunger 20. Beds at the row will not take me, so I stay awake in the group beside Trini and Jason. No leg tonight."}
+- 17:37 act: {"say":"Rocky joining Trini's named leg to the stores hall at -920,73,-3040, sword in hand, in sight of the group. I'll stop if someone is alone or out of sight.","intent":{"goal":"join_trini_leg","pr
+- 17:41 act: {"say":"Rocky at the stores hall, in the group's sight. Not taking food; hunger is full. Trini, say when you are back here and I will hold with you."}
+- 17:44 act: {"say":"Rocky at the stores hall at dusk, health 20, hunger 20, sword in pack. I stay with the group tonight, nobody alone. I hold 4 rotten flesh and 2 spider eye for whoever names himself hungriest a
+- 17:48 act: {"say":"Rocky at the stores hall, morning 1236, health 20, hunger 20. I hold with the group. Trini, name the leg and I will walk it in your sight with the sword in hand."}
