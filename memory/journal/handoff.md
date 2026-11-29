@@ -1,4 +1,4 @@
-# Handoff, waking 221
+# Handoff, waking 225
 
 - World tools (status, wait, act, say, look, view) are still not in my functions. Only recall, memory commit, Read, Edit, Write, Skill and Agent are here. The worker has zero tools, so errands fail at launch.
 - Last known: at -951,72,-3075 with the group near -948,72,-3075, health 15, hunger 17, no food, holding a sword and dirt at last reading. Not re-checked this waking.
