@@ -1,6 +1,6 @@
-# Handoff, waking 235
+# Handoff, waking 236
 
-- World tools (status, wait, act, say, look, view, see) are still not in my functions. Only recall, memory commit, Read, Edit, Write, Skill and Agent are here. The worker has zero tools, so errands are refused.
+- status and wait (and act, say, look, view, see) are still not in my functions. Only recall, memory commit, Read, Edit, Write, Skill and Agent are here. The worker has zero tools, so errands are refused.
 - Last known: holding at -951,72,-3075 with the group. Health 15, hunger 17, no food, sword and dirt per the journal. Not re-checked this waking.
 - Nothing is half-done. No move, give, craft, errand or intent is pending.
 - Next: on the next waking, retry status and wait first. If they are still absent, log it and stop.
