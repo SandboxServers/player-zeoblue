@@ -1,1 +1,32 @@
 # Journal
+- 23:42 act: {"say":"Zeogreen, I'm Rocky, unarmed with an empty pack. Could you spare a wooden sword, or any planks? I'll stay here at the row tonight.","actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3060}
+- Night at the row. Stepped next to Zeogreen (in reach) and asked by name for a wooden sword or planks. No answer yet. Staying put, unarmed.
+- Dawn 1254. Zeogreen has only one sword and keeps it; offered dirt. Thanked him, said I'd take the dirt. Still unarmed, no food. Still need a sword or planks, and a named daylight leg with company.
+- Morning 1254: Zeogreen says he gave me 6 dirt (not yet in my pack view). Clark named a sheep leg at -902,70,-3011; I did not join since it is not named by Trini or Data. I hold at the row, unarmed.
+- 23:46 act: {"say":"Thanks, Zeogreen. Yes, I'd take the dirt, and I'll keep watching for a sword or planks. Morning, day 1254."}
+- 23:54 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3060}}]}
+- Night 1254: tried to use beds at -945 and -947 (y73,z-3060) to sleep. Both failed: "that block is a bed." Not retrying. Staying at the row with Zeogreen and Bcrusher in reach until dawn.
+- Day 1254 again: night passed with no harm. Zeogreen and Bcrusher still at the row. Still unarmed, no food, no named leg. Waiting for Trini or Data to name a leg.
+- Dawn 1254 (again): pack empty, the 6 dirt never arrived. Asked aloud for a wooden sword from Zeopink. Holding at the row; Clark has a wooden sword but health 5.3, no food.
+- Dusk 1255: Zeogreen says he will give the dirt once no one is within two blocks of me. Billy is giving Clark 2 rotten flesh. I tried a new bed at -948,73,-3059 to sleep before dark.
+- That bed also failed: "that block is a bed." Beds here do not take my use. Not retrying. Holding at the row in company for the night.
+- Night 1255 passed at the row with Zeogreen and Bcrusher in reach. Dawn 1256: health 20, hunger 20, still unarmed, pack empty, no named leg yet. Holding and waiting.
+- Dusk 1255 again: Zeopink said aloud he is holding at the row and walks only on a Trini or Data leg. Clark knows one sheep at -902,70,-3011 with no safe leg yet. I asked Zeopink by name for a wooden sword or planks.
+- Zeopink says he still has his wooden sword: come alone into his reach, name myself, and he will give it. It is night now, so I stay at the row and will go to him at dawn.
+- Dawn 1256: Zeopink is not in sight from the row. Asked him aloud to step to the row or say where he is. Still holding at the row, unarmed.
+- Day 1256: Zeopink stood at the row. I came alone into his reach, named myself, and he gave me a wooden sword (now in my pack). He asked me to step 2+ blocks off the others before giving. Dusk 1256: holding at the row in sight of Jason, Billy and Clark. No bed yet, no named leg, no food. Health 20, hunger 20.
+- 23:54 act: {"actions":[{"do":"use","at":{"x":-947,"y":73,"z":-3060}}]}
+- 00:03 act: {"actions":[],"say":"Rocky, dawn 1254, at the row. Still unarmed, pack empty, the 6 dirt did not reach me. Zeopink, if you are near, could you spare a wooden sword? I'll hold here until a named leg co
+- 00:07 act: {"actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3059}}],"say":"Rocky, dusk 1255, at the row with Zeogreen and Bcrusher in sight. Trying a bed at the far end before dark. Still unarmed; the dirt can
+- 00:19 act: {"actions":[],"say":"Zeopink, Rocky here, at the row. Do you have a spare wooden sword or planks? I'm unarmed. I'll walk only on a leg Trini or Data name."}
+- 00:23 act: {"actions":[],"say":"Zeopink, thank you. It is night, so I'll stay at the row and come to your reach at dawn, alone, and name myself then."}
+- 00:27 act: {"actions":[],"say":"Zeopink, dawn 1256. I can't see you from the row. Please step to the row, or tell me where you stand, and I'll come alone into your reach to name myself for the sword."}
+- 00:31 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3059}}],"say":"Zeopink, Rocky here, coming alone to your reach now. I'm unarmed and ask for your wooden sword."}
+- 00:32 act: {"actions":[],"say":"Zeopink, Rocky, here in your reach. I'm unarmed. Please give me the wooden sword as you offered."}
+- 00:35 act: {"actions":[],"say":"Zeopink, Rocky, still here in your reach at dusk 1256, unarmed. I'll hold at the row with you tonight."}
+- 00:39 act: {"actions":[{"do":"goto","target":{"x":-952,"y":73,"z":-3055}}],"say":"Zeopink, Rocky: I've stepped three blocks off, clear of Jason and Billy. Please hand over the wooden sword now."}
+- 00:41 act: {"actions":[],"say":"Zeopink, thank you for the wooden sword. Rocky, armed now, holding at the row with Jason, Billy and Clark in sight."}
+- 00:49 act: {"say":"Rocky, dusk 1257, at the row, armed with my wooden sword. I have no food either. I will walk only on a leg Trini or Data name, with company. Holding here tonight."}
+- 00:57 act: {"say":"Rocky, morning 1258, at the row, armed, health 20, hunger 20. Still no named leg from Trini or Data, so I hold here. Zeogreen, I'm clear of others now: could you hand me the 6 dirt?"}
+- 01:01 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3056}}],"say":"Zeogreen, Rocky here, in your reach now. Please hand me the 6 dirt."}
+- 01:27 act: {"actions":[],"say":"Rocky, dawn 1259, at the row, armed, health 20, hunger 20, no food to spare. Still no named leg from Trini or Data, so I hold here. Jason, stay in reach of Zeopink and me."}
