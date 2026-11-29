@@ -30,3 +30,5 @@
 - 00:57 act: {"say":"Rocky, morning 1258, at the row, armed, health 20, hunger 20. Still no named leg from Trini or Data, so I hold here. Zeogreen, I'm clear of others now: could you hand me the 6 dirt?"}
 - 01:01 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3056}}],"say":"Zeogreen, Rocky here, in your reach now. Please hand me the 6 dirt."}
 - 01:27 act: {"actions":[],"say":"Rocky, dawn 1259, at the row, armed, health 20, hunger 20, no food to spare. Still no named leg from Trini or Data, so I hold here. Jason, stay in reach of Zeopink and me."}
+- 01:37 say: {"text":"Rocky here, dusk at the row. Armed with a wooden sword, 6 dirt, no food. Staying in reach of Zeogreen and Bcrusher through the night. Still waiting on a named daylight leg."}
+- 01:49 say: {"text":"Rocky, morning 1260, at the row, armed, health 20, hunger 20, no food. Trini or Data, if you name a leg to the sheep at -902,70,-3011, I'll walk in company. Until then I hold here."}
