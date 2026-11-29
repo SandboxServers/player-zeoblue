@@ -1,7 +1,8 @@
-# Handoff, night 1312
+# Handoff, dusk 1320
 
-- Health 20, hunger 20. Pack: 3 baked_potato, 6 dirt, 2 rotten_flesh, 1 stick, wooden_sword.
-- At the bed row, -944,73,-3047. Data and MacDonald in reach. No errand out, nothing half-done.
-- Skeletons shooting around the stores and chests. Holding here through the night.
-- Pending: Zack food when alone within 2 blocks (he is at -941,73,-3053). Zeogreen potato if asked. Lara 1 dirt. Food shares to Uhura, Katniss, Yoda, Anning.
-- Next morning: wait for Trini's named daylight leg before any walk.
+- Health 20, hunger 17. Pack: 2 baked_potato, 6 dirt, 3 rotten_flesh, 1 stick, wooden_sword (held).
+- At -919,71,-3041 by the stores chests, with Billy and Clark in reach. No errand out, nothing half-done.
+- Hold one baked_potato for Trini. Give only when she or Clark asks, and only when they are alone within 2 blocks.
+- Zack has his chicken from Trini; food for Zack only when alone within 2 blocks at hunger 10 or below.
+- Lewis, Jason, Beverly, Kat, Leonardo: food offers stand, given only when alone within 2 blocks.
+- Walks on hold until Trini names the next full-daylight leg.

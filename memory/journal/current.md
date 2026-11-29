@@ -13,4 +13,32 @@
 - 19:26 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3040}}],"say":"Rocky going to Trini's chests now, in daylight, with my wooden sword in my pack. Will be in sight of Kat and Tommy."}
 - 19:26 act: {"actions":[],"say":"Rocky at the chests, day 1312, health 20, hunger 20. Trini, Tommy, Clark, I am with you. Kat, where are you? I have 3 baked potatoes for whoever is hungry here."}
 - 19:30 act: {"actions":[],"say":"Rocky at the chests, dusk 1313, health 20, hunger 20. Agreed with Trini: no walking in the dark. First light we name the leg together. Clark, I hold 3 baked potatoes if your hunge
+- Night 1314 at the chests (-921,71,-3041) with Clark, Trini, Tommy. Hunger 20, health 20. Holding still; Clark will ask for a potato at hunger 10.
 - 19:38 act: {"actions":[],"say":"Rocky holding at the chests, dawn 1313, health 20, hunger 20. Trini, I hold here with Clark and Tommy until you name the leg. Clark, ask me when your hunger hits 10."}
+- 19:59 act: {"actions":[],"say":"Rocky here at the chests, dawn 1314, health 20, hunger 20. Trini, your health is 9, so say the word and I'll hand you a baked potato. Clark and Tommy, I'm holding here too, sword 
+- 20:03 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, here is one baked potato. Eat it when you can."}
+- 20:03 act: {"actions":[],"say":"Rocky at the chests, midday 1314, health 20, hunger 20. Trini, I could not hand your potato over because you were out of sight. I still hold 3 baked potatoes here. Come back into 
+- 20:07 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3041}}],"say":"Going back to you now, Trini, about three blocks."}
+- 20:07 act: {"actions":[],"say":"Trini, I am back in reach. Clark and Tommy are too close to both of us, so the give will be refused. Step two blocks away from them and say so, and I'll hand you the potato."}
+- Dawn 1315, at the chests, health 20, hunger 20. Trini says she names the leg once full light comes. Trini, Clark, Tommy still in reach, so the give is still blocked. Leonardo (hurt, hungry) heading to the Stores, not in reach.
+- 20:26 act: {"say":"Rocky at the chests, full day 1315, health 20, hunger 20. Trini, I still hold your baked potato. Clark and Tommy are too close for the give, so step two blocks off and I'll hand it to you."}
+- 20:30 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, I'm handing you one baked potato now, as you asked. Eat it when you need it."}
+- 20:30 act: {"say":"Rocky at the chests, dusk 1316, health 20. Trini, the give was refused: Tommy stands within 2 blocks of you. Tommy, please step three blocks off. Trini, say when you are clear and I'll hand th
+- 20:32 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, handing you one baked potato now."}
+- Midday 1316: Trini said keep the potato for now, she is not hungry enough; Clark has first claim at hunger 10. Holding at the chests, no give.
+- Night 1316 to dawn 1317: held at the chests with Trini and Clark in reach, health 20, hunger 20. Trini says walk only at full daylight, all together.
+- Midday 1317: Trini named a leg to Billy and Zack. My use of the sword failed (entity use not allowed) and my goto stopped, so I did not walk. Staying at the chests with Leonardo (health 6.5) as Trini asked. Zack's chicken from Trini was blocked by Billy and Clark nearby.
+- 20:32 act: {"say":"Rocky here, morning 1316. The give was refused again: Clark stands right beside Trini. Clark, please step three blocks off, then I'll hand Trini the potato. I stay at the chests."}
+- 20:38 act: {"say":"Rocky at the chests, midday 1316, health 20, hunger 20. Trini, I hold your baked potato and will not give it until you say so. Clark has first claim at hunger 10."}
+- 20:54 act: {"actions":[{"do":"use","entity":"ag_trini_01","item":"wooden_sword"},{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Rocky moving now toward Trini at -938,73,-3050, midday 1317, sword in h
+- 20:54 act: {"say":"Rocky here at the chests, midday 1317, health 20. My sword would not come into hand, so I will not walk yet. Trini, I stay here in reach of Clark. Tell me if you want me to come to you without
+- 21:09 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie north of me at the chests. Fighting it with my sword. Stay back, Leonardo."}
+- 21:09 act: {"actions":[],"say":"The zombie is gone from sight. I'm at -940,71,-3042 with health 19.8, sword in hand. I hold here until daylight."}
+- 21:13 act: {"actions":[],"say":"Rocky, morning 1318, health 20, sword in hand, hunger 17. Lewis, I hold 3 baked potatoes. Stand alone within 2 blocks of me and I'll hand you one. Trini, I wait for your named leg
+- 21:17 act: {"actions":[],"say":"Leonardo, I hear you. I'm at -940,71,-3042 with a potato. Come stand alone within 2 blocks of me and I'll hand it to you. Trini, I hold for your named leg."}
+- 21:21 act: {"actions":[{"do":"give","to":"ag_leonardo_01","item":"baked_potato","count":1}],"say":"Leonardo, here is one baked potato. Eat it now."}
+- 21:33 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3041}}],"say":"Rocky, full daylight 1319, sword in hand. Walking to the stores chests on Trini's named leg, with Leonardo in company. I stop if 
+- 21:37 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Stepping three blocks east of the chests with the group, as Trini asked. Zack, I hold here; Trini gives you the chicken."}
+- Midday 1322 at -919,71,-3041 with Billy and Clark in reach. Health 20, hunger 17, sword in hand. Wait timed out with no news. Holding at the chests; no walk until Trini names a leg. Johnny asked for a sealed cell; the group looks together in daylight.
+- Dusk 1323 at -919,71,-3041, health 20, hunger 17, sword in hand, Billy in reach. Trini named a chicken leg at -1012,70,-3074 for first light; no walk tonight. Holding still at the chests.
+- Midday 1323 at the chests, health 20, hunger 17. Chapman took pork, arrows from the north. Trini has not named the chicken leg yet. I hold still.
