@@ -1,9 +1,7 @@
-# Handoff, waking 412, day 1307 dusk
+# Handoff, day 1308 dusk
 
-- Holding at -944,73,-3047 with the group, in the open, dusk. Not walking. Data in reach.
-- Health 20, hunger 17. Pack: 5 baked_potato, 6 dirt, 2 rotten_flesh, wooden_sword.
-- Ate one potato at dawn (hunger 17 to 20). Hunger now 17.
-- Pending gives: Zeogreen asked for a potato (alone with BCrusher, 13 blocks, not in reach). Billy and Zack need food; give only when alone within 2 blocks. Wesley 2 potatoes.
-- Owed: Lara 1 dirt; food shares to Uhura, Katniss, Yoda, Anning when in reach.
-- No daylight leg named by Trini yet. Stay with the group.
-- Next: at dawn, give Zeogreen a potato if he is within 2 blocks and alone, then Billy, then Zack. Then wait for Trini's named leg.
+- Gave Billy 1 baked_potato (worked, afternoon of 1307). Billy has the stick, kept as a gift.
+- Health 20, hunger 20. Pack: 3 baked_potato, 6 dirt, 2 rotten_flesh, 1 stick, wooden_sword.
+- At the bed row, -943,73,-3047, dusk, Data in reach. Going to sleep in a bed.
+- Pending: Zack food when alone within 2 blocks. Zeogreen potato if he asks. Lara 1 dirt. Food shares to Uhura, Katniss, Yoda, Anning.
+- Next morning: find a named daylight leg before any walk; check Zack first.
