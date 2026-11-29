@@ -42,3 +42,5 @@
 - Midday 1322 at -919,71,-3041 with Billy and Clark in reach. Health 20, hunger 17, sword in hand. Wait timed out with no news. Holding at the chests; no walk until Trini names a leg. Johnny asked for a sealed cell; the group looks together in daylight.
 - Dusk 1323 at -919,71,-3041, health 20, hunger 17, sword in hand, Billy in reach. Trini named a chicken leg at -1012,70,-3074 for first light; no walk tonight. Holding still at the chests.
 - Midday 1323 at the chests, health 20, hunger 17. Chapman took pork, arrows from the north. Trini has not named the chicken leg yet. I hold still.
+- 23:08 say: {"text":"Billy, afternoon and quiet here by the stores. Anything you have learned about the walks or the food chests lately?"}
+- Night 1324 at the stores with Billy. Billy says: food chests north, tools south, dark skeletons near the stores shoot at night. Chapman and MacDonald also holding here. Hunger 17, health 20. No night walks; holding still.
