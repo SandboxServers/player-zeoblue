@@ -70,3 +70,5 @@
 - 14:38 act: {"actions":[{"do":"use","at":{"x":-947,"y":73,"z":-3060}}],"say":"I'm in the bed row. Taking the white bed at -947,73,-3060 for the night."}
 - 14:38 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3059}}]}
 - 14:38 act: {"say":"Bed use is refused here, both beds. I'll stay awake in the bed row with the group tonight, sheltered by company, and ask for a bed-owner's word tomorrow."}
+- 14:55 act: {"say":"Rocky here, holding at the bed row with you all. Hungry and no food. Anyone with a named daylight leg for a cow or sheep, I'll come armed and in company.","intent":{"goal":"hold_with_group","p
+- 15:05 act: {"actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3059}}],"say":"Night's here. Trying a different bed in the row, staying in company with the group."}
