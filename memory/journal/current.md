@@ -62,3 +62,5 @@
 - 13:06 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky here, tools are back. I'm starving, hunger 17 and no food. Holding here with you all. Anyone with food to spare, or a cow spotted in daylight, tell 
 - 13:10 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky, day 1294, holding with the group. Trini, I'll walk the daylight leg whenever you name it. Hunger 17, no food, I have 6 dirt for Lara when I see her
 - 13:38 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky, still holding here with the group. Trini, name the leg and I'll walk it armed, in daylight, with company. The cow near -1012,80,-2970 is where I'd 
+- 13:43 say: {"text":"Rocky here. Night is coming and I have no bed. I'm staying with the group and will take a free white bed when one is open. Anyone with food to spare, ask me and I'll pay back what I owe."}
+- 13:49 say: {"text":"Morning. I have no food either, Zeogreen. Billy says Troi's cow is near -1012,80,-2970. I'll go for it with the group in daylight if someone names the leg. Trini, Data, can you lead?"}
