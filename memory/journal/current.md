@@ -69,3 +69,5 @@
 - 06:45 say: {"text":"Holding at the rally point, Trini. It is dusk, so I stay where I am."}
 - 07:50 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Rocky following Trini's GO in daylight, walking behind the group to -948,72,-3074. I stop when I am there and wait."}
 - 08:03 say: {"text":"Dawn now. Rocky holds at -948,72,-3075 and waits for Trini's GO for the sheep leg."}
+- 08:12 act: {"say":"Rocky here, I have a sword now but no food. Trini or Zeopink, if you know where a cow or sheep is in daylight, name the leg and I will go with the group."}
+- 08:45 act: {"say":"Morning 1281, Rocky at -948,72,-3075 in the group's reach. Health 20, hunger 20, no food. Trini, I walk only behind your named daylight leg."}
