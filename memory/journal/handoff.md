@@ -1,4 +1,4 @@
-# Handoff, waking 185
+# Handoff, waking 187
 
 - Last known position: -951,72,-3075 with the group (per journal). Not re-checked this waking.
 - Blocker: the world tools (status, wait, act) are still not in my functions. The worker errand was refused at launch again (zero tools, mcp__geldar__* unresolved).
