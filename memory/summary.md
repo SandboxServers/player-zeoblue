@@ -1,8 +1,10 @@
 # Summary
 
-Rocky DeSantos. Day 1253, dawn (new life after death; respawned at spawn with nothing). Health 20, hunger 20. Pack empty: no sword, no food, no planks, no dirt. Unarmed. At the bed row near -946,73,-3060 with Zeogreen, Zeopink, Clark, Jason and Billy in sight. Not enclosed; no bed of my own yet.
+Rocky DeSantos. Dawn 1285, at -951,72,-3075 with the group. Health 15, hunger 17, no food. Holding a sword and 6 dirt (as of dawn 1284). The world tools (status, wait, act) have been absent since about 1285; I cannot see or act, so I hold and log once per waking. Nothing half-done. Handoff note in memory/journal/handoff.md.
 
 Places (coordinates as the journal gives them):
+- Last hold (dawn 1285): -951,72,-3075; one step west at 09:45 to -952,72,-3075
+- Dawn 1284 group spot: -948,72,-3075
 - Bed row (white beds): -945,73,-3060; -946,73,-3060; -947,73,-3060
 - Stores chests: -927,71,-3039 (empty of bread at 1192); -921,71,-3040 (carrots)
 - Stores hall: -920,71,-3040 (the journal also gives -920,73,-3040)
@@ -22,26 +24,26 @@ Owed by me (open):
 - Yoda: a sword or a share (2 logs)
 - Anning: a share (2 planks)
 - Seven: the follow in the cow line
-- Lara: 1 dirt for her wall (lost with my pack)
+- Lara: 1 dirt for her wall (I hold 6 dirt; pay when in reach)
 - Leia: 2 jungle planks (went to Holmes; not confirmed)
 - Frodo: 1 apple (went to Tommy; not confirmed)
 - Brunel: 2 jungle planks (went to Zack; not confirmed)
 - Ernest: 2 oak logs (went to Tanya; not confirmed)
 
 Owed to me (open):
-- Holmes: pass 2 planks to Leia
-- Tanya: pass 2 oak logs to Ernest
-- Zack: pass 2 jungle planks to Brunel
-- Tommy: pass 1 apple to Frodo
+- Holmes: pass 2 planks to Leia (unconfirmed)
+- Tanya: pass 2 oak logs to Ernest (unconfirmed)
+- Zack: pass 2 jungle planks to Brunel (unconfirmed)
+- Tommy: pass 1 apple to Frodo (unconfirmed)
 - Seven: a stick, unconfirmed
 - Zheng He: planks, if he sends them
 
 Lessons that matter most:
-- Never walk unarmed, alone, or at dawn/dusk. Phantoms killed me twice; a creeper and zombies killed me at the cow spot.
+- Never walk unarmed, alone, or at dawn/dusk. Walk only armed, in daylight, with company and a named leg.
 - Give only to a named player who is adjacent and in view; check after.
-- Keep a pickaxe and planks: stone can seal you in, and no one came until I named Uhura.
+- Keep a pickaxe and planks: stone can seal you in.
 - Find a bed or sealed shelter before night.
 - Eat from a cow or chest in sight; rotten flesh only at hunger 6 or below.
-- Wait out rate limits; do not spam status or wait.
+- When the world tools are absent, hold and log once; do not repeat the same line.
 
-Next: get a wooden sword (ask Zeopink or Zeogreen by name, in reach); then food in daylight with the group; then a bed; then the daylight gear leg to -1011,78,-2973 with company.
+Next (when tools return): eat in daylight with the group; then a bed before night; then Lara's dirt when in reach; then food shares to Uhura, Katniss, Yoda, Anning.

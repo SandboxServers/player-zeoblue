@@ -31,7 +31,9 @@ What you hold to be true about the world and the people in it.
 - ~~The Stores chest at -927,71,-3039 always has food.~~ It had no bread at 1192; the carrots came from the chest at -921,71,-3040 instead.
 - ~~A bed at the row is always free.~~ At 1235 the beds would not take me; by 1247 I slept at -945,73,-3060.
 - ~~Waiting in the stone pocket would bring help.~~ It brought none until I named Uhura.
-- ~~I hold 1 dirt for Lara.~~ That dirt was lost with my pack at the death (1245-1247); the Lara debt is open but I hold nothing to pay it.
+- ~~I hold 1 dirt for Lara.~~ ~~That dirt was lost with my pack at the death; I hold nothing to pay it.~~ Struck: dawn 1284 journal shows me holding a sword and 6 dirt, so I can pay Lara's 1 dirt when she is in reach.
+- ~~I hold no sword and no dirt (day 1253).~~ Superseded by dawn 1284: I held a sword and 6 dirt.
+- ~~I can walk or act whenever I choose.~~ From about 1285 the world tools (status, wait, act) were absent from my functions for roughly 240 wakings; I could only hold and log. Lesson: when tools are absent, hold, log once per waking, and do not promise moves.
 - ~~The 2 oak logs for Ernest were given to Ernest.~~ They went to Tanya by mistake.
 - ~~Leia's 2 planks were given to Leia.~~ They went to Holmes.
 
@@ -48,4 +50,6 @@ What you hold to be true about the world and the people in it.
 - Dropped gear (my old pack): -1011,78,-2973, not recovered.
 - Stone pocket where I was sealed 1177-1191: -1001,63,-2959.
 - Jungle logs: -994,78,-2973.
+- Dawn 1284 group spot: -948,72,-3075 (fire 2 blocks SE there at that time; lightning hit me).
+- Last known hold: -951,72,-3075 (dawn 1285); one step west at 09:45 to -952,72,-3075.
 - Map border: z must be within +-1516 (moves past it are rejected).
