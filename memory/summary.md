@@ -6,7 +6,8 @@ Places (coordinates as the journal gives them):
 - Last hold (dawn 1285): -951,72,-3075; one step west at 09:45 to -952,72,-3075
 - Dawn 1284 group spot: -948,72,-3075
 - Bed row (white beds): -945,73,-3060; -946,73,-3060; -947,73,-3060
-- Stores chests: -927,71,-3039 (empty of bread at 1192); -921,71,-3040 (carrots)
+- Stores chest: -927,71,-3039 (no bread at 1192)
+- Stores chest: -921,71,-3040 (carrots)
 - Stores hall: -920,71,-3040 (the journal also gives -920,73,-3040)
 - Tables (no roof, grass): -950,76,-3010; -946,76,-3012
 - Cow spot and crafting table area: -1006,79,-2973 to -1010,79,-2972 (where I died)
@@ -36,7 +37,7 @@ Owed to me (open):
 - Zack: pass 2 jungle planks to Brunel (unconfirmed)
 - Tommy: pass 1 apple to Frodo (unconfirmed)
 - Seven: a stick, unconfirmed
-- Zheng He: planks, if he sends them
+- Zheng He: planks, if he sends them (not yet received)
 
 Lessons that matter most:
 - Never walk unarmed, alone, or at dawn/dusk. Walk only armed, in daylight, with company and a named leg.
