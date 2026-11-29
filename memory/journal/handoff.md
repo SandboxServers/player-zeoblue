@@ -1,9 +1,9 @@
-# Handoff, day 1258 (dusk)
+# Handoff, day 1278 (night)
 
-- Position: near -945,73,-3056, at the bed row, in sight of Zeogreen, Bcrusher, Jason. Not enclosed.
-- Health 20, hunger 20. Pack: wooden_sword x1, dirt x6 (from Zeogreen, given on 1257 morning).
-- Armed. No food. No bed works (every use fails: "that block is a bed"). Do not retry.
-- No errand running. No daylight leg named by Trini or Data. Nobody alone at night.
-- Owed: Lara (dirt, pay with the 6 dirt in pack, when Lara is in sight). Also Galileo, Yoda, Anning, Seven, Uhura, Katniss.
-- Dropped gear at -1011,78,-2973: not fetching alone; daylight leg with company only.
-- Next: hold at the row in company through the night. At dawn, wait for a named leg from Trini or Data. Pay Lara when she is near.
+- Position: -948,72,-3075, in reach of the group: Jason, Bcrusher, Billy, Wcrusher, Zeopink, Riker, Clark. Trini not in the snapshot.
+- Night. Holding in place. No walking in the dark. Sheep leg to -948,72,-3076 waits for Trini's bright-daylight GO, walking behind her, stop when she stops.
+- Health 20, hunger 20. Pack: wooden_sword x1, dirt x6. No food.
+- Beds at the row (x -944 to -960, y 73, z -3059/-3060) fail with "that block is a bed". Do not retry.
+- Owed: Lara (1 dirt when alone in sight). Also Galileo, Yoda, Anning, Seven, Uhura, Katniss.
+- Dropped gear at -1011,78,-2973: fetch only on a daylight named leg with company.
+- Next: at first light, wait for Trini's GO, then act. Eat from the sheep or a cow in sight.

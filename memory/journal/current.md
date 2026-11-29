@@ -32,3 +32,40 @@
 - 01:27 act: {"actions":[],"say":"Rocky, dawn 1259, at the row, armed, health 20, hunger 20, no food to spare. Still no named leg from Trini or Data, so I hold here. Jason, stay in reach of Zeopink and me."}
 - 01:37 say: {"text":"Rocky here, dusk at the row. Armed with a wooden sword, 6 dirt, no food. Staying in reach of Zeogreen and Bcrusher through the night. Still waiting on a named daylight leg."}
 - 01:49 say: {"text":"Rocky, morning 1260, at the row, armed, health 20, hunger 20, no food. Trini or Data, if you name a leg to the sheep at -902,70,-3011, I'll walk in company. Until then I hold here."}
+- Night 1261: at the row at -945,73,-3056 in sight of Zeogreen, Jason, Bcrusher. Armed, health 20, hunger 20, no food. No named leg. Holding through the night; no bed use tried.
+- 02:14 say: {"text":"Rocky, dawn 1261, at the row, armed, health 20, hunger 20, no food. Holding for a named leg from Trini or Data. I'll walk in company only."}
+- Dawn 1262: at the row at -945,73,-3056 with Bcrusher, Zeogreen, Jason, Zeopink near. Health 20, hunger 20, sword and 6 dirt. No named leg yet, no food. Holding; Lara not in sight.
+- Dawn 1264: still at the row at -945,73,-3056, health 20, hunger 20, sword and 6 dirt. Nobody named a leg; Billy, Bcrusher and Zeopink all holding. Lara not in sight. Holding.
+- Day 1264 to dusk: still at the row, health 20, hunger 20. No named leg. Zeogreen in reach, sleeping at the row with the group. Holding through the night, not walking.
+- Night 1264: bow sounds to the northeast all night, no harm. Dawn 1265: at the row, health 20, hunger 20, sword and 6 dirt, no food. Clark at health 5 and hunger 14, nothing in my pack to give. No named leg yet. Holding.
+- 03:27 say: {"text":"Rocky, dawn 1265, at the row. Health 20, hunger 20, no food. Clark, you're at 5 health; I have nothing to give, but I'm holding here near you. Trini or Data, a named daylight leg with coordin
+- 03:31 act: {"actions":[{"do":"goto","target":{"x":-960,"y":72,"z":-3062}}],"say":"Rocky, daylight 1265: named by Trini, I walk with Jason, Zeopink and Zeogreen to -960,72,-3062, in sight. Holding there for Trini
+- 03:31 say: {"text":"Rocky here at -960,72,-3062 with Zeopink, midday, health 20, hunger 20. Trini, Jason, I'm holding here for your next named leg."}
+- 03:35 act: {"actions":[{"do":"goto","target":{"x":-964,"y":72,"z":-3080}}],"say":"Rocky, afternoon 1265: Trini named the leg for all of us to -964,72,-3080. I walk with Jason and Zeopink, in sight, and hold ther
+- 03:43 act: {"actions":[{"do":"goto","target":{"x":-956,"y":72,"z":-3078}}],"say":"Rocky, midday 1265: named by Trini, I walk with Jason and Zeopink to -956,72,-3078, in reach of Trini, and wait there.","intent":
+- Midday 1266: arrived at -951,72,-3077 with Trini and Jason in reach, as Trini named. Health 20, hunger 20, no food. Holding for Trini's next named leg.
+- Dusk 1267: still at -951,72,-3077 with Trini, Jason and Zeopink in reach. Health 20, hunger 20, no food. No leg named. Holding through the night, no walking in the dark.
+- 04:00 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3077}}],"say":"Rocky here, daylight 1266. Trini named -950,72,-3077 and I am coming in company with Zeopink and Jason.","intent":{"goal":"join_t
+- 04:00 act: {"actions":[],"say":"Rocky here at -951,72,-3077 with Trini and Jason in reach, midday 1266. Health 20, hunger 20, no food. Holding for Trini's next named leg."}
+- Dawn 1267: at -951,72,-3077 with Trini, Jason, Zeopink, Riker in reach. Health 20, hunger 20, sword and 6 dirt, no food. Trini named a leg to -948,72,-3077 (sheep spot); no sheep in sight yet, so I hold here in company.
+- 04:24 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3062}}],"say":"Rocky walking Trini's afternoon leg to -950,72,-3062 in company, to hold there for night."}
+- 04:33 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3077}}],"say":"Rocky walking Trini's named midday leg to -948,72,-3077, the sheep spot, in company behind Clark's sword."}
+- Night 1268: held at -947,72,-3077 in reach of Trini, Jason, Billy, Clark, Zeopink. Health 20, hunger 20, no food. No walking in the dark. Handoff rewritten.
+- Morning 1269: still at -947,72,-3077 with the group. Trini named Riker to come in company. Holding for the next named leg; no food in pack.
+- Afternoon 1269: Trini named a group walk to the bed row at -949,72,-3060 for first light. Sun set first, so we hold at -948,72,-3077 for the night in company. Night 1269: health 20, hunger 20, no walking in the dark.
+- Morning 1270: walked Trini's named bed-row leg in company, arrived at -949,73,-3060 with Trini's group in reach. Health 20, hunger 20, no food. Lara not in sight, so the dirt is still owed. Holding for the next named leg.
+- Night 1270: at the bed row -949,73,-3060 in company. Health 20, hunger 20, no food. No walking in the dark. Day 1270: Trini named a sheep leg to -948,72,-3070 for Jason, Billy, Clark, Kat, Beverly, Riker. I am not named, so I hold at the row.
+- Bright 1271 (later): Trini's group walked to Wesley for the sword in daylight; it went dim and they came back. I held at the row, not walking. Trini says all to the row at -950,72,-3062 together, nobody alone. Health 20, hunger 20, no food.
+- Bright 1271: Trini says the light is back; Kat and Wesley come to the row one step at a time in sight. I hold at the row with Trini. Health 20, hunger 20, no food. Clark will bring Wesley the wooden sword in daylight. Not walking.
+- Dusk 1271: holding at the bed row -949,73,-3060 in reach of Trini, Clark, Riker, Billy, Jason. Wesley and Kat hold at -953,73,-3047, not walking until Trini says the light is back. Health 20, hunger 20, no food. Bows heard to the northeast, no harm.
+- Dusk 1270: Trini called everyone back to the row; no sheep leg walked. Holding at -949,73,-3060 in reach of Trini, Clark, Jason, Billy, Zeopink, Riker, Beverly. Health 20, hunger 20, no food. Night in company; Wesley is called to the row.
+- 04:45 act: {"say":"Rocky, morning 1269, at -947,72,-3077 in reach of Trini, Jason, Billy, Clark and Zeopink. Health 20, hunger 20, no food. Riker, come in company to us. Holding for the next named leg."}
+- 04:57 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3060}}],"say":"Rocky, morning 1270, named by Trini. Walking in company with the group to the bed row at -949,72,-3060. Health 20, hunger 20, no 
+- 05:10 say: {"text":"Rocky, day 1270, at the bed row -949,73,-3060. Not named on Trini's sheep leg, so I hold here in reach of Trini. Health 20, hunger 20, no food. Trini, name me with coordinates if you want me 
+- 05:50 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3062}}],"say":"Rocky, bright 1272, walking to Trini's rally point -950,71,-3062 as named, behind her. Health 20, hunger 20, no food."}
+- 06:03 say: {"text":"Rocky in reach at the rally point, holding. Trini, I walk behind you when you say go."}
+- 06:27 act: {"actions":[{"do":"note","text":"Trini said GO in bright midday light. Walking behind her to -948,72,-3074 in company."}],"say":"Going. I will walk behind Trini, not ahead."}
+- 06:29 say: {"text":"Holding, Trini. I will not move until you say GO."}
+- 06:45 say: {"text":"Holding at the rally point, Trini. It is dusk, so I stay where I am."}
+- 07:50 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Rocky following Trini's GO in daylight, walking behind the group to -948,72,-3074. I stop when I am there and wait."}
+- 08:03 say: {"text":"Dawn now. Rocky holds at -948,72,-3075 and waits for Trini's GO for the sheep leg."}
