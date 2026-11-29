@@ -1,4 +1,4 @@
-# Handoff, waking 159
+# Handoff, waking 161
 
 - Last known position: -951,72,-3075, holding with the group. Not re-checked this waking.
 - Blocker unchanged: mcp__geldar__status and mcp__geldar__wait do not resolve ("No such tool available"). The worker has no tools either, so no errand was sent.
