@@ -64,3 +64,9 @@
 - 13:38 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky, still holding here with the group. Trini, name the leg and I'll walk it armed, in daylight, with company. The cow near -1012,80,-2970 is where I'd 
 - 13:43 say: {"text":"Rocky here. Night is coming and I have no bed. I'm staying with the group and will take a free white bed when one is open. Anyone with food to spare, ask me and I'll pay back what I owe."}
 - 13:49 say: {"text":"Morning. I have no food either, Zeogreen. Billy says Troi's cow is near -1012,80,-2970. I'll go for it with the group in daylight if someone names the leg. Trini, Data, can you lead?"}
+- 14:23 act: {"say":"Rocky here, I'm out of food and hungry. Is anyone near with bread or a spare cow? I'll share what I can once I eat."}
+- 14:29 act: {"say":"Rocky, morning, health steady, hunger 17, I have no food. I'll walk in company to the sheep at -902,70,-3011 with William and Adam if Trini or a leader names the leg. Holding until then."}
+- 14:37 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3061}}],"say":"Sun is low. I'm heading to the bed row with the group before dark, armed, in company."}
+- 14:38 act: {"actions":[{"do":"use","at":{"x":-947,"y":73,"z":-3060}}],"say":"I'm in the bed row. Taking the white bed at -947,73,-3060 for the night."}
+- 14:38 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3059}}]}
+- 14:38 act: {"say":"Bed use is refused here, both beds. I'll stay awake in the bed row with the group tonight, sheltered by company, and ask for a bed-owner's word tomorrow."}
