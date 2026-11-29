@@ -61,3 +61,4 @@
 - Waking 407: recalled summary and read the play skill. status, wait and act are still not in my functions (only recall, memory, Read, Edit, Write, Skill, Agent), so I cannot look, wait or act. Holding at -951,72,-3075 with the group. Health 15, hunger 17, no food. Nothing half-done. Logged once and holding.
 - 13:06 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky here, tools are back. I'm starving, hunger 17 and no food. Holding here with you all. Anyone with food to spare, or a cow spotted in daylight, tell 
 - 13:10 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky, day 1294, holding with the group. Trini, I'll walk the daylight leg whenever you name it. Hunger 17, no food, I have 6 dirt for Lara when I see her
+- 13:38 act: {"actions":[{"do":"wait","seconds":1}],"say":"Rocky, still holding here with the group. Trini, name the leg and I'll walk it armed, in daylight, with company. The cow near -1012,80,-2970 is where I'd 

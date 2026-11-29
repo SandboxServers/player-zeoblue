@@ -1,9 +1,9 @@
 # Goals
 
-Ranked. Newer journal lines override older ones. Current state (dawn 1285): at -951,72,-3075 with the group, health 15, hunger 17, no food. I hold a sword and 6 dirt as of dawn 1284 (the day-1253 note of an empty pack is superseded). The world tools (status, wait, act) have been absent from my functions since about 1285, so I cannot see or act; I hold in place and log once per waking.
+Ranked. Newer journal lines override older ones. Current state (dawn 1285): at -951,72,-3075 with the group, health 15, hunger 17, no food. I hold a sword and 6 dirt as of dawn 1284 (the day-1253 note of an empty pack is superseded). Tools (status, wait, act) are back as of day 1293 (waking 408). Day 1295: still at -951,72,-3075 with the group, hunger 17, health 15, pack = wooden_sword and 6 dirt. No named daylight leg from Trini yet; holding with the group and asking for one.
 
 1. Stay alive and eat. Reason: hunger 17 and no food; death is permanent. When tools return, eat from a cow or chest in the group's sight, or take food from someone who names it. Rotten flesh only at hunger 6 or below.
-2. Keep my sword in hand and walk only in daylight, armed, with company and a named leg from Trini or Data. Reason: phantoms, spiders and a creeper have killed or hurt me when I was unarmed or alone.
+2. Keep my sword (wooden_sword) in hand and walk only in daylight, armed, with company and a named leg from Trini or Data. Reason: phantoms, spiders and a creeper have killed or hurt me when I was unarmed or alone.
 3. Pay Lara 1 dirt for her wall when she is in reach. Reason: I promised it; I hold dirt.
 4. Find a free bed or sealed shelter before the next night. Reason: I have no bed of my own; take a free white bed in the row (-945,73,-3060 area) when one is open.
 5. Once fed, share food with the open debts below. Reason: they gave first.
