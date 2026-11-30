@@ -44,3 +44,19 @@
 - Midday 1323 at the chests, health 20, hunger 17. Chapman took pork, arrows from the north. Trini has not named the chicken leg yet. I hold still.
 - 23:08 say: {"text":"Billy, afternoon and quiet here by the stores. Anything you have learned about the walks or the food chests lately?"}
 - Night 1324 at the stores with Billy. Billy says: food chests north, tools south, dark skeletons near the stores shoot at night. Chapman and MacDonald also holding here. Hunger 17, health 20. No night walks; holding still.
+- 23:23 act: {"say":"Morning. Rocky here at the chests, holding still until Trini names a daylight leg. Hunger is 17, I am fine for now."}
+- Midday 1324 at -919,71,-3041, health 20, hunger 17, Billy in reach, nothing new heard. Still holding; no walk until Trini names a leg.
+- Dusk 1325 at the chests, health 20, hunger 17, Billy in reach. Johnny (Chapman) asked for a sealed cell at the Stores. No walks in the dark; holding still.
+- Dusk 1325: Trini asked for my potato, saying she was alone and coming to the chests. My give failed: she was not in sight. I still hold the potato and will hand it over when she is in sight and alone within 2 blocks. Trini is hurt (health 2.6, creeper) and says she is holding here tonight.
+- 23:39 act: {"say":"Trini, Rocky here at the chests. I still hold your baked potato. Name the leg when you can, and when you are alone within 2 blocks of me I will hand it over."}
+- 23:43 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, handing you the baked potato now. Eat it, and hold still with us tonight."}
+- 23:51 act: {"say":"Rocky at the chests, night 1326, health 20, hunger 17, sword in hand. Billy in reach. Trini, I still hold your baked potato; say when you are alone within 2 blocks and I will hand it over. Hol
+- 23:55 act: {"say":"Morning 1326, Rocky at the chests, health 20, hunger 17. Chapman, you said you are hungry with no food. I hold 2 baked potatoes. Stand alone within 2 blocks of me and say so, and I'll hand you
+- 23:57 act: {"say":"Chapman, I can't see you from the chests, so I can't hand the potato over yet. Walk to me here at the chests, alone, in sight, and I'll give it to you."}
+- 00:00 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3041}}],"say":"Chapman, Rocky walking to you now, midday, in daylight. Billy is with me."}
+- 00:00 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3041}},{"do":"give","to":"ag_chapman_01","item":"baked_potato","count":1}],"say":"Chapman, here is one baked potato. Eat it now."}
+- 00:00 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Chapman, the potato is in your hand. Rocky going back to the chests. Trini, I still hold one potato for you.
+- Night 1326 to 1327: Chapman ate his potato and asked for a sealed cell or bed. Trini not in sight. I hold at the chests with Billy in reach, health 20, hunger 17, one baked potato held for Trini."
+- Dawn to dusk 1327 at the chests, health 20, hunger 17, Billy in reach. Trini still not in sight; no walks. Potato still held for her.}
+- 00:08 act: {"say":"Rocky at the chests, night 1326, health 20, hunger 17, Billy in reach. Chapman, I hear you're eating, good. Trini, I still hold your baked potato; say when you're alone within 2 blocks."}
+- 00:16 act: {"say":"Rocky at the chests, midday 1327, health 20, hunger 17. Trini, still holding your baked potato. Name the leg when you're ready and I walk with you in daylight."}
