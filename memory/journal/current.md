@@ -83,3 +83,5 @@
 - 01:19 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, Data and Troi have stepped clear, so I am giving you the potato now."}
 - 01:36 act: {"actions":[],"say":"Zack, Rocky here at the bed row, sword in hand. I hold no potato now, only 6 dirt and 3 rotten flesh. I will not walk to your pack without Trini's named daylight leg, but I stay w
 - 01:45 say: {"text":"Rocky here at the bed row. Dusk is coming, so I hold in company and walk no more tonight. I have 3 rotten flesh if anyone is badly hungry."}
+- 01:47 say: {"text":"It's dusk and I'm staying put by the bed row with Data and Zeogreen. I'll walk at dawn with a named leg."}
+- Night 1331 to dawn 1332 at the bed row (-944,73,-3049), health 20, hunger 17, sword in pack. Held still with Data and Zeogreen. Zeopink asked Laforge for the potato, not me. Dawn now; no walk until Trini names a leg. Lara's 1 dirt still owed when she is alone in reach.
