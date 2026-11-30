@@ -1,4 +1,7 @@
 # Journal
+- Dusk 1328 at the bed row stop (-936,73,-3047), in company with Trini's group, health 20, hunger 17, sword in hand. Leg three done. Still holding my potato for Trini; no give while others are in reach.
+- Midday 1328 at the food chests (-928,71,-3040) on Trini's leg two, health 20, hunger 17, sword in hand. Trini, Lewis, Chapman all in reach, so no give. Still holding my potato for Trini until she is alone within 2 blocks and asks.
+- Morning 1328 at -919,71,-3041 with Billy in reach, health 20, hunger 17. Said hello; still holding my 1 baked potato for Trini. No walk until she names a daylight leg.
 - 19:01 morning 1311 at bed row, hunger 20. Said my food offer; holding still for Trini's daylight leg. Zack not in reach.
 - 19:10 day 1312 still at bed row, hunger 20. Jason gave Tanya a potato. Zack holding nearby, no one asked me. Still waiting on Trini's daylight leg; not walking.
 - Night 1312: wrote handoff, slept at the bed row. Digest says Billy hit to health 3, Picard 4.7, Deanna Troi health 2 at the Stores. Nobody has asked me for potatoes yet except Zack (not in reach).
@@ -60,3 +63,21 @@
 - Dawn to dusk 1327 at the chests, health 20, hunger 17, Billy in reach. Trini still not in sight; no walks. Potato still held for her.}
 - 00:08 act: {"say":"Rocky at the chests, night 1326, health 20, hunger 17, Billy in reach. Chapman, I hear you're eating, good. Trini, I still hold your baked potato; say when you're alone within 2 blocks."}
 - 00:16 act: {"say":"Rocky at the chests, midday 1327, health 20, hunger 17. Trini, still holding your baked potato. Name the leg when you're ready and I walk with you in daylight."}
+- 00:33 act: {"say":"Morning. Billy, you holding up? I've got one baked potato and I'm keeping it for Trini. Let's wait for her named leg."}
+- 00:37 act: {"actions":[{"do":"use","item":"wooden_sword","at":{"x":-919,"y":71,"z":-3040}},{"do":"goto","target":{"x":-928,"y":71,"z":-3040}}],"say":"Trini's leg two to the food chests, midday, in daylight. Rock
+- 00:37 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3040}}],"say":"Walking to the food chests now, sword in hand, in daylight with Trini's leg two."}
+- 00:42 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Rocky walking leg three with Trini to the bed row stop, sword in hand, in company before dusk."}
+- 00:46 act: {"say":"Rocky holding at the bed row stop for the night, in company with Lewis, Jason, Picard and Worf. No walking in the dark. Trini, name my leg at first light."}
+- 00:50 act: {"say":"Rocky, midday 1329, at the bed row stop in company, health 20, hunger 17. I hold 1 baked potato, promised to Trini, and 6 dirt, 1 owed to Lara. Trini, name my leg when you are ready."}
+- 01:02 act: {"say":"Rocky, here at the bed row. Zeogreen is lowest at health 4. Trini, I still hold my baked potato for you. If you would rather it go to Zeogreen, say so and I will hand it to him when he stands 
+- 01:06 act: {"say":"Zeogreen, Rocky coming to you now in daylight with the potato. I will hand it over when no one else is within 2 blocks.","actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3048}}]}
+- 01:06 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, here is the baked potato. Eat it and breathe."}
+- 01:06 act: {"say":"Trini, you are within 2 blocks of Zeogreen, so the potato stays with me. Could you step back a few blocks for a moment?"}
+- 01:07 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, the potato is going to you now."}
+- 01:07 act: {"say":"Zeogreen, someone is still within 2 blocks of you, so the potato stays in my pack. I hold it for you. Step away from the crowd when you can, and I will hand it over."}
+- 01:11 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, the potato is yours now. Eat it."}
+- 01:11 act: {"say":"Zeogreen, others are still within 2 blocks of you, so the potato stays in my pack. At dawn, when you stand alone in reach, I will hand it to you."}
+- 01:15 act: {"actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3048}},{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Morning 1331, Zeogreen. I am beside you now with your potato.
+- 01:15 say: {"text":"Zeogreen, Rocky. The give is still refused, so the potato stays with me. Trini, Tommy and Chapman have the bread; when you stand clear of the others, I will hand it to you."}
+- 01:19 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, Data and Troi have stepped clear, so I am giving you the potato now."}
+- 01:36 act: {"actions":[],"say":"Zack, Rocky here at the bed row, sword in hand. I hold no potato now, only 6 dirt and 3 rotten flesh. I will not walk to your pack without Trini's named daylight leg, but I stay w
