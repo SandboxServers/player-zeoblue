@@ -1,4 +1,5 @@
 # Journal
+- Dusk 1331 at the bed row (-944,73,-3049), health 20, hunger 17, sword in hand, in company with Data, Zeogreen. Zeopink asked for food (empty pack); I hold only 3 rotten flesh and said so. Holding still for the night; no walk until Trini names a daylight leg.
 - Dusk 1328 at the bed row stop (-936,73,-3047), in company with Trini's group, health 20, hunger 17, sword in hand. Leg three done. Still holding my potato for Trini; no give while others are in reach.
 - Midday 1328 at the food chests (-928,71,-3040) on Trini's leg two, health 20, hunger 17, sword in hand. Trini, Lewis, Chapman all in reach, so no give. Still holding my potato for Trini until she is alone within 2 blocks and asks.
 - Morning 1328 at -919,71,-3041 with Billy in reach, health 20, hunger 17. Said hello; still holding my 1 baked potato for Trini. No walk until she names a daylight leg.
@@ -81,3 +82,4 @@
 - 01:15 say: {"text":"Zeogreen, Rocky. The give is still refused, so the potato stays with me. Trini, Tommy and Chapman have the bread; when you stand clear of the others, I will hand it to you."}
 - 01:19 act: {"actions":[{"do":"give","to":"ag_zeogreen_01","item":"baked_potato","count":1}],"say":"Zeogreen, Data and Troi have stepped clear, so I am giving you the potato now."}
 - 01:36 act: {"actions":[],"say":"Zack, Rocky here at the bed row, sword in hand. I hold no potato now, only 6 dirt and 3 rotten flesh. I will not walk to your pack without Trini's named daylight leg, but I stay w
+- 01:45 say: {"text":"Rocky here at the bed row. Dusk is coming, so I hold in company and walk no more tonight. I have 3 rotten flesh if anyone is badly hungry."}
