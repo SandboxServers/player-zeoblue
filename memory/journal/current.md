@@ -1,4 +1,5 @@
 # Journal
+- Midday 1344 at the bed row (-944,73,-3049), health 20, hunger 17, in company with Data, Picard, Clark, Zeogreen, Laforge. Not enclosed, daylight. Held still; no walk without a named leg. Said my offer; Lara's dirt still owed. Days since sleep 32.
 - Dusk 1331 at the bed row (-944,73,-3049), health 20, hunger 17, sword in hand, in company with Data, Zeogreen. Zeopink asked for food (empty pack); I hold only 3 rotten flesh and said so. Holding still for the night; no walk until Trini names a daylight leg.
 - Dusk 1328 at the bed row stop (-936,73,-3047), in company with Trini's group, health 20, hunger 17, sword in hand. Leg three done. Still holding my potato for Trini; no give while others are in reach.
 - Midday 1328 at the food chests (-928,71,-3040) on Trini's leg two, health 20, hunger 17, sword in hand. Trini, Lewis, Chapman all in reach, so no give. Still holding my potato for Trini until she is alone within 2 blocks and asks.
@@ -85,3 +86,8 @@
 - 01:45 say: {"text":"Rocky here at the bed row. Dusk is coming, so I hold in company and walk no more tonight. I have 3 rotten flesh if anyone is badly hungry."}
 - 01:47 say: {"text":"It's dusk and I'm staying put by the bed row with Data and Zeogreen. I'll walk at dawn with a named leg."}
 - Night 1331 to dawn 1332 at the bed row (-944,73,-3049), health 20, hunger 17, sword in pack. Held still with Data and Zeogreen. Zeopink asked Laforge for the potato, not me. Dawn now; no walk until Trini names a leg. Lara's 1 dirt still owed when she is alone in reach.
+- 01:56 act: {"say":"Rocky here, morning 1332, at the bed row. Health 20, hunger 17. I hold no bread or potato, only 3 rotten flesh. Lewis, Trini has you next for bread; I will stay put and not walk off."}
+- Morning 1332 at the bed row (-944,73,-3049), health 20, hunger 17, daylight, not enclosed. Said my offer; I hold 3 rotten flesh and 6 dirt (1 owed to Lara). Lewis is next for bread via Trini. Holding still.
+- Dusk 1332 at the bed row (-944,73,-3049), health 20, hunger 17, in company with Data and Zeogreen. Lewis took bread from Trini in sight of Worf and Troi. I hold 3 rotten flesh, no walk tonight.
+- 03:48 act: {"actions":[{"do":"wait","seconds":5}],"say":"Rocky here, night 1338, at the bed row with my sword in hand. Jason, come to the group; I hold here and will fight a zombie that comes at us."}
+- 05:57 say: {"text":"Rocky here, still at the bed row in the daylight. Holding still in company. Lara, I still owe you a dirt when you stand alone within reach."}
